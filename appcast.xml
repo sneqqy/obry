@@ -3,6 +3,15 @@
     <channel>
         <title>Obry</title>
         <item>
+            <title>1.3.2</title>
+            <pubDate>Wed, 11 Nov 2026 22:37:45 +0200</pubDate>
+            <description>Touch screen support, pulling cards out of Recents with two fingers, and other fixes and improvements.</description>
+            <sparkle:version>125</sparkle:version>
+            <sparkle:shortVersionString>1.3.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/sneqqy/obry/releases/download/v1.3.2/Obry.dmg" length="10267392" type="application/octet-stream" sparkle:edSignature="mKmxM+SE/+RYlGwQoxmMLBw5jYDu00UNJ5wzXZG1kc/uwu2lJZAtoCyDIl7Xf7FBvqdA86wh012+ZCP2y3UrBg=="/>
+        </item>
+        <item>
             <title>1.3.1</title>
             <pubDate>Mon, 02 Nov 2026 17:36:49 +0200</pubDate>
             <description>Capture open menus, copy the card under the pointer with ⌘C, steadier throws and docking, and other fixes and improvements.</description>
