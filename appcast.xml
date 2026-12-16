@@ -3,6 +3,15 @@
     <channel>
         <title>Obry</title>
         <item>
+            <title>1.4.3</title>
+            <pubDate>Wed, 16 Dec 2026 11:18:15 +0200</pubDate>
+            <description>Hotfix: fixed a crash when drawing on some text cards.</description>
+            <sparkle:version>130</sparkle:version>
+            <sparkle:shortVersionString>1.4.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/sneqqy/obry/releases/download/v1.4.3/Obry.dmg" length="12345874" type="application/octet-stream" sparkle:edSignature="0mxRKbcyTKeshL9eVOaTxRn+ey/nopN73D7f0bhOV3pApaMzSYaHfe8FcFrnXO+VW/ZFN7K99l1M1LV7ZlSaBg=="/>
+        </item>
+        <item>
             <title>1.4.2</title>
             <pubDate>Tue, 15 Dec 2026 17:56:21 +0200</pubDate>
             <description>Search in Recents, ten new interface languages, and other fixes and improvements.</description>
